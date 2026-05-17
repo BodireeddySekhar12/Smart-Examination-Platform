@@ -1,0 +1,109 @@
+[
+  {
+    "_id": "69be6f2cb262029e40addba9",
+    "examId": "71947394-ec95-4212-90d3-75255886f084",
+    "userId": "69be6ee1b262029e40addb80",
+    "answers": {
+      "698ae19cdd4294335560de29": "698ae19cdd4294335560de2d",
+      "698ae1ccdd4294335560de30": "698ae1ccdd4294335560de33",
+      "698ae206dd4294335560de37": "698ae206dd4294335560de39",
+      "698ae22bdd4294335560de3e": "698ae22bdd4294335560de40"
+    },
+    "totalMarks": 0,
+    "percentage": 0,
+    "showToStudent": false,
+    "codingMarks": 0,
+    "totalScore": 0,
+    "feedback": "",
+    "status": "completed",
+    "codingAnswers": [],
+    "createdAt": "2026-03-21T10:13:00.775Z",
+    "updatedAt": "2026-03-21T10:13:03.516Z",
+    "__v": 0
+  },
+  {
+    "_id": "69be4d0429777ceebc9f7d73",
+    "examId": "6a00140f-73fb-4e05-b4b8-1f4b18a7f29a",
+    "userId": "69be396e55c4e2786890f47e",
+    "answers": {
+      "698a22f3665971fd4b1cb9da": "698a22f3665971fd4b1cb9dc",
+      "698a232b665971fd4b1cb9e1": "698a232b665971fd4b1cb9e3",
+      "698a2357665971fd4b1cb9e8": "698a2357665971fd4b1cb9ea",
+      "698a237f665971fd4b1cb9ef": "698a237f665971fd4b1cb9f2",
+      "698a23c1665971fd4b1cb9f6": "fgfjgfhfhgfyjgfytrhreygkftohdyrugstruiijruyggjfuyhftytygtyrde65rjfhdyrtyfyuruitjkgkhuqeofuioawrygqweroyguorwhgiofuoghfuiohgifdygofshgihsfilughiosfy",
+      "698a23e6665971fd4b1cb9f9": "gjguyiuutturkouhuiyiyiuy",
+      "698a23ed665971fd4b1cb9fc": "ghgjggkhytgityiytiuut"
+    },
+    "totalMarks": 1,
+    "percentage": 14.285714285714285,
+    "showToStudent": false,
+    "codingMarks": 0,
+    "totalScore": 1,
+    "feedback": "",
+    "status": "completed",
+    "codingAnswers": [],
+    "createdAt": "2026-03-21T07:47:16.849Z",
+    "updatedAt": "2026-03-21T07:47:20.508Z",
+    "__v": 0
+  },
+  {
+    "_id": "69be4a0529777ceebc9f7ce4",
+    "examId": "b6dd56a7-209b-497f-943f-befc7f837614",
+    "userId": "69be396e55c4e2786890f47e",
+    "answers": {},
+    "totalMarks": 0,
+    "percentage": 0,
+    "showToStudent": false,
+    "codingMarks": 0,
+    "totalScore": 0,
+    "feedback": "",
+    "status": "completed",
+    "codingAnswers": [],
+    "createdAt": "2026-03-21T07:34:29.022Z",
+    "updatedAt": "2026-03-21T07:34:29.022Z",
+    "__v": 0
+  },
+  {
+    "_id": "69be418355c4e2786890f683",
+    "examId": "71947394-ec95-4212-90d3-75255886f084",
+    "userId": "69be396e55c4e2786890f47e",
+    "answers": {
+      "698ae19cdd4294335560de29": "698ae19cdd4294335560de2b",
+      "698ae1ccdd4294335560de30": "698ae1ccdd4294335560de32",
+      "698ae206dd4294335560de37": "698ae206dd4294335560de3a",
+      "698ae22bdd4294335560de3e": "698ae22bdd4294335560de3f"
+    },
+    "totalMarks": 2,
+    "percentage": 50,
+    "showToStudent": false,
+    "codingMarks": 0,
+    "totalScore": 2,
+    "feedback": "",
+    "status": "completed",
+    "codingAnswers": [],
+    "createdAt": "2026-03-21T06:58:11.276Z",
+    "updatedAt": "2026-03-21T07:33:45.684Z",
+    "__v": 0
+  },
+  {
+    "_id": "69be3bf655c4e2786890f5f2",
+    "examId": "a5fb22cf-8b98-4ec8-b609-709c6a244db2",
+    "userId": "69be396e55c4e2786890f47e",
+    "answers": {
+      "69bc2a8e24f644956f22f487": "69bc2a8e24f644956f22f489",
+      "69bc2aa224f644956f22f48e": "69bc2aa224f644956f22f491",
+      "69bc2ab224f644956f22f495": "jvgjjgjhfhjhjhgjfyutkjtjutygguguytutthrytrytrtyjguyuikghjfutkgghruthefhwruhghtuwuetajhoohjoaetohagetiojhtjlj"
+    },
+    "totalMarks": 2,
+    "percentage": 66.66666666666666,
+    "showToStudent": false,
+    "codingMarks": 0,
+    "totalScore": 2,
+    "feedback": "",
+    "status": "completed",
+    "codingAnswers": [],
+    "createdAt": "2026-03-21T06:34:30.368Z",
+    "updatedAt": "2026-03-21T06:34:32.692Z",
+    "__v": 0
+  }
+]

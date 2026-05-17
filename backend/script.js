@@ -1,0 +1,3 @@
+// each question  one mark
+
+// Write your code here...

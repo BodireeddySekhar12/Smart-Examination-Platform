@@ -1,0 +1,118 @@
+{
+  "_id": "69be4d075674822c33cc4638",
+  "examId": "6a00140f-73fb-4e05-b4b8-1f4b18a7f29a",
+  "email": "tharun@gmail.com",
+  "__v": 0,
+  "abnormalGazeCount": 0,
+  "audioActivityCount": 0,
+  "cellPhoneCount": 0,
+  "createdAt": "2026-03-21T07:47:19.929Z",
+  "keystrokeWarningCount": 0,
+  "multipleFaceCount": 0,
+  "noFaceCount": 0,
+  "prohibitedObjectCount": 0,
+  "screenActivityCount": 0,
+  "screenshots": [
+    {
+      "url": "http://localhost:5000/uploads/cheating_1774079165726.jpg",
+      "type": "audioActivity",
+      "detectedObject": null,
+      "detectedAt": "2026-03-21T07:46:06.481Z",
+      "_id": "69be4d0829777ceebc9f7dbc"
+    },
+    {
+      "url": "http://localhost:5000/uploads/cheating_1774079166424.jpg",
+      "type": "audioActivity",
+      "detectedObject": null,
+      "detectedAt": "2026-03-21T07:46:06.550Z",
+      "_id": "69be4d0829777ceebc9f7dbd"
+    },
+    {
+      "url": "http://localhost:5000/uploads/cheating_1774079168658.jpg",
+      "type": "cellPhone",
+      "detectedObject": null,
+      "detectedAt": "2026-03-21T07:46:08.742Z",
+      "_id": "69be4d0829777ceebc9f7dbe"
+    },
+    {
+      "url": "http://localhost:5000/uploads/cheating_1774079170378.jpg",
+      "type": "cellPhone",
+      "detectedObject": null,
+      "detectedAt": "2026-03-21T07:46:10.456Z",
+      "_id": "69be4d0829777ceebc9f7dbf"
+    },
+    {
+      "url": "http://localhost:5000/uploads/cheating_1774079173831.jpg",
+      "type": "noFace",
+      "detectedObject": null,
+      "detectedAt": "2026-03-21T07:46:13.859Z",
+      "_id": "69be4d0829777ceebc9f7dc0"
+    },
+    {
+      "url": "http://localhost:5000/uploads/cheating_1774079184575.jpg",
+      "type": "noFace",
+      "detectedObject": null,
+      "detectedAt": "2026-03-21T07:46:24.604Z",
+      "_id": "69be4d0829777ceebc9f7dc1"
+    },
+    {
+      "url": "http://localhost:5000/uploads/cheating_1774079189906.jpg",
+      "type": "cellPhone",
+      "detectedObject": null,
+      "detectedAt": "2026-03-21T07:46:29.935Z",
+      "_id": "69be4d0829777ceebc9f7dc2"
+    },
+    {
+      "url": "http://localhost:5000/uploads/cheating_1774079190666.jpg",
+      "type": "cellPhone",
+      "detectedObject": null,
+      "detectedAt": "2026-03-21T07:46:30.704Z",
+      "_id": "69be4d0829777ceebc9f7dc3"
+    },
+    {
+      "url": "http://localhost:5000/uploads/cheating_1774079201177.jpg",
+      "type": "audioActivity",
+      "detectedObject": null,
+      "detectedAt": "2026-03-21T07:46:41.292Z",
+      "_id": "69be4d0829777ceebc9f7dc4"
+    },
+    {
+      "url": "http://localhost:5000/uploads/cheating_1774079201259.jpg",
+      "type": "audioActivity",
+      "detectedObject": null,
+      "detectedAt": "2026-03-21T07:46:41.302Z",
+      "_id": "69be4d0829777ceebc9f7dc5"
+    },
+    {
+      "url": "http://localhost:5000/uploads/cheating_1774079202526.jpg",
+      "type": "audioActivity",
+      "detectedObject": null,
+      "detectedAt": "2026-03-21T07:46:43.414Z",
+      "_id": "69be4d0829777ceebc9f7dc6"
+    },
+    {
+      "url": "http://localhost:5000/uploads/cheating_1774079203016.jpg",
+      "type": "audioActivity",
+      "detectedObject": null,
+      "detectedAt": "2026-03-21T07:46:43.440Z",
+      "_id": "69be4d0829777ceebc9f7dc7"
+    },
+    {
+      "url": "http://localhost:5000/uploads/cheating_1774079203393.jpg",
+      "type": "audioActivity",
+      "detectedObject": null,
+      "detectedAt": "2026-03-21T07:46:43.458Z",
+      "_id": "69be4d0829777ceebc9f7dc8"
+    },
+    {
+      "url": "http://localhost:5000/uploads/cheating_1774079203640.jpg",
+      "type": "audioActivity",
+      "detectedObject": null,
+      "detectedAt": "2026-03-21T07:46:43.759Z",
+      "_id": "69be4d0829777ceebc9f7dc9"
+    }
+  ],
+  "suspiciousTypingCount": 0,
+  "updatedAt": "2026-03-21T07:47:20.829Z",
+  "username": "tharun"
+}
